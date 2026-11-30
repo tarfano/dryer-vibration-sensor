@@ -6,7 +6,7 @@ blueprint:
     Built for the Dryer Vibration Sensor, but works with any "running"
     binary sensor.
   domain: automation
-  source_url: https://github.com/YOUR_GITHUB_USER/dryer-vibration-sensor/blob/main/homeassistant/blueprints/dryer_done_notify.yaml
+  source_url: https://github.com/tarfano/dryer-vibration-sensor/blob/main/homeassistant/blueprints/dryer_done_notify.yaml
   input:
     running_sensor:
       name: Dryer running sensor
