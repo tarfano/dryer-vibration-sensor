@@ -1,0 +1,16 @@
+# Simple status card (core Home Assistant, no custom cards needed).
+# Replace basement_dryer with your device's friendly name in snake_case.
+type: tile
+entity: binary_sensor.basement_dryer_running
+name: Dryer
+icon: mdi:tumble-dryer
+features_position: bottom
+vertical: false
+---
+# Calibration view: live vibration vs. the run threshold.
+type: history-graph
+title: Dryer vibration
+hours_to_show: 6
+entities:
+  - entity: sensor.basement_dryer_vibration
+  - entity: number.basement_dryer_run_threshold
